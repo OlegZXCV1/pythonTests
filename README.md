@@ -17,6 +17,7 @@ Lightweight example repo showing how AI helpers, a minimal API, and a console UI
 
 - Start the API server via `python examples/run_api.py` and then call `python examples/api_client.py` to preview `/generate` responses.
 - Exercise the console UI by running `python examples/ui_demo.py`.
+- See a full conversation workflow via `python examples/conversation_demo.py`.
 
 ## Testing
 
